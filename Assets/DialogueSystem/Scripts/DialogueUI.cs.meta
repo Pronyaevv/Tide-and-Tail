@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 32003b8ba983f7245b94e3f254602540
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - dialoguePanel: {instanceID: 0}
+  - speakerNameText: {instanceID: 0}
+  - dialogueText: {instanceID: 0}
+  - dialogueManager: {instanceID: 0}
+  - choicesContainer: {instanceID: 0}
+  - choiceButtonPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
