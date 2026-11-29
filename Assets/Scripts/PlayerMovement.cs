@@ -13,6 +13,7 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D rb;
     private Vector2 moveInput;
     private Vector2 lastMoveDirection = Vector2.down;
+    private bool canMove = true;
 
     private void Awake()
     {
@@ -30,11 +31,19 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        rb.linearVelocity = moveInput * moveSpeed;
+        rb.linearVelocity = canMove
+            ? moveInput * moveSpeed
+            : Vector2.zero;
     }
 
     private void ReadInput()
     {
+        if (!canMove)
+        {
+            moveInput = Vector2.zero;
+            return;
+        }
+
         Vector2 rawInput = Vector2.zero;
         Keyboard kb = Keyboard.current;
 
@@ -62,5 +71,17 @@ public class PlayerMovement : MonoBehaviour
         animator.SetFloat("MoveX", lastMoveDirection.x);
         animator.SetFloat("MoveY", lastMoveDirection.y);
         animator.SetFloat("Speed", moveInput.sqrMagnitude);
+    }
+
+    public void SetMovementEnabled(bool enabled)
+    {
+        canMove = enabled;
+
+        if (!canMove)
+        {
+            moveInput = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
+            UpdateAnimator();
+        }
     }
 }
