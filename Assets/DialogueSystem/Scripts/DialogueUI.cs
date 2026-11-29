@@ -167,7 +167,10 @@ public sealed class DialogueUI : MonoBehaviour, IPointerClickHandler
         speakerNameText.text = node.SpeakerName ?? "";
 
         if (!windowAnimator.IsShowing)
+        {
+            LayoutDialogueBlocks(node.Text, node.ChoiceCount > 0);
             windowAnimator.Show();
+        }
 
         if (windowAnimator.IsFullyOpen)
             BeginTyping(node.Text);
@@ -241,6 +244,7 @@ public sealed class DialogueUI : MonoBehaviour, IPointerClickHandler
     {
         if (!isConfigured ||
             !dialogueManager.IsDialogueActive ||
+            !windowAnimator.IsFullyOpen ||
             textAnimator.IsTyping)
         {
             return;
@@ -355,10 +359,23 @@ public sealed class DialogueUI : MonoBehaviour, IPointerClickHandler
     }
 
 
-    private void OnChoiceSelected(int choiceIndex)
+    public void OnChoiceSelected(int choiceIndex)
     {
-        if (dialogueManager == null ||
-            !dialogueManager.IsDialogueActive)
+        if (!isConfigured ||
+            !dialogueManager.IsDialogueActive ||
+            !windowAnimator.IsFullyOpen ||
+            !choicesContainer.activeInHierarchy ||
+            activeButtons.Count == 0 ||
+            textAnimator.IsTyping)
+        {
+            return;
+        }
+
+        DialogueNode node = dialogueManager.CurrentNode;
+
+        if (node == null ||
+            !node.TryGetChoice(choiceIndex, out DialogueChoice choice) ||
+            choice == null)
         {
             return;
         }

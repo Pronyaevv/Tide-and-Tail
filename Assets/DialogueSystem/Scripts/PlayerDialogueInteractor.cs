@@ -16,6 +16,19 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
     private readonly List<NPCDialogueTrigger> nearbyNPCs = new();
 
     private bool ownsDialogue;
+    private static readonly (Key Main, Key Numpad)[] ChoiceKeys =
+{
+    (Key.Digit1, Key.Numpad1),
+    (Key.Digit2, Key.Numpad2),
+    (Key.Digit3, Key.Numpad3),
+    (Key.Digit4, Key.Numpad4),
+    (Key.Digit5, Key.Numpad5),
+    (Key.Digit6, Key.Numpad6),
+    (Key.Digit7, Key.Numpad7),
+    (Key.Digit8, Key.Numpad8),
+    (Key.Digit9, Key.Numpad9),
+    (Key.Digit0, Key.Numpad0)
+};
 
     private void Awake()
     {
@@ -73,9 +86,25 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
 
         if (ownsDialogue)
         {
-            if (Keyboard.current?.rKey.wasPressedThisFrame == true)
+            Keyboard keyboard = Keyboard.current;
+
+            if (keyboard == null)
+                return;
+
+            if (keyboard.rKey.wasPressedThisFrame)
             {
                 dialogueUI.RequestContinue();
+                return;
+            }
+
+            for (int i = 0; i < ChoiceKeys.Length; i++)
+            {
+                if (keyboard[ChoiceKeys[i].Main].wasPressedThisFrame ||
+                    keyboard[ChoiceKeys[i].Numpad].wasPressedThisFrame)
+                {
+                    dialogueUI.OnChoiceSelected(i);
+                    break;
+                }
             }
 
             return;

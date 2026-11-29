@@ -29,7 +29,15 @@ public sealed class DialogueChoiceButton : MonoBehaviour, IScrollHandler
     {
         choiceIndex = index;
         onSelected = callback;
-        choiceText.text = text ?? "";
+        string label = text ?? "";
+
+        if (index < 10)
+        {
+            int keyNumber = index == 9 ? 0 : index + 1;
+            label = $"{keyNumber}. {label}";
+        }
+
+        choiceText.text = label;
         scrollOffset = 0f;
         LayoutElement layout = GetComponent<LayoutElement>();
 
