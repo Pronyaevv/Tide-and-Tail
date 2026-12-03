@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 66735216}
   - component: {fileID: 66735215}
   - component: {fileID: 66735218}
+  - component: {fileID: 66735219}
   m_Layer: 0
   m_Name: NPC_Mirra
   m_TagString: Untagged
@@ -305,6 +306,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.75, y: 0.9}
   m_EdgeRadius: 0
+--- !u!114 &66735219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 66735214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b4449c016b06d04ca25c230f70fb6cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  baseOrder: 5000
 --- !u!1 &184752135
 GameObject:
   m_ObjectHideFlags: 0
@@ -6794,6 +6808,7 @@ GameObject:
   - component: {fileID: 1004110092}
   - component: {fileID: 1004110091}
   - component: {fileID: 1004110094}
+  - component: {fileID: 1004110095}
   m_Layer: 0
   m_Name: NPC_Badger
   m_TagString: Untagged
@@ -6968,6 +6983,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.75, y: 0.9}
   m_EdgeRadius: 0
+--- !u!114 &1004110095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1004110090}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b4449c016b06d04ca25c230f70fb6cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSort
+  baseOrder: 5000
 --- !u!1 &1019231523
 GameObject:
   m_ObjectHideFlags: 0
