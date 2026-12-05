@@ -14,8 +14,11 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
     [SerializeField] private GameObject interactionHint;
 
     private readonly List<NPCDialogueTrigger> nearbyNPCs = new();
+    private readonly List<RaycastHit2D> obstacleHits = new();
 
     private bool ownsDialogue;
+
+    private NPCDialogueTrigger activeInteraction;
     private static readonly (Key Main, Key Numpad)[] ChoiceKeys =
 {
     (Key.Digit1, Key.Numpad1),
@@ -69,6 +72,7 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
         }
 
         ownsDialogue = false;
+        activeInteraction = null;
         nearbyNPCs.Clear();
 
         if (movement != null)
@@ -113,6 +117,8 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
         if (dialogueManager.IsDialogueActive)
             return;
 
+        RefreshHint();
+
         if (Keyboard.current?.eKey.wasPressedThisFrame != true)
             return;
 
@@ -123,6 +129,7 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
 
         if (dialogueManager.StartDialogue(npc.Dialogue))
         {
+            activeInteraction = npc;
             ownsDialogue = true;
             movement.SetMovementEnabled(false);
             RefreshHint();
@@ -144,6 +151,39 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
         RefreshHint();
     }
 
+    private bool HasObstacle(NPCDialogueTrigger npc)
+    {
+        ContactFilter2D filter = new ContactFilter2D
+        {
+            useTriggers = false
+        };
+
+        Physics2D.Linecast(
+            transform.position,
+            npc.transform.position,
+            filter,
+            obstacleHits);
+
+        foreach (RaycastHit2D hit in obstacleHits)
+        {
+            if (hit.collider == null)
+                continue;
+
+            Transform hitTransform = hit.collider.transform;
+
+            if (hitTransform.IsChildOf(transform))
+                continue;
+
+            if (hitTransform.IsChildOf(npc.transform) ||
+                npc.transform.IsChildOf(hitTransform))
+                continue;
+
+            return true;
+        }
+
+        return false;
+    }
+
     private NPCDialogueTrigger GetNearbyNPC()
     {
         NPCDialogueTrigger closest = null;
@@ -151,8 +191,12 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
 
         foreach (NPCDialogueTrigger npc in nearbyNPCs)
         {
-            if (npc == null || !npc.isActiveAndEnabled)
+            if (npc == null ||
+                !npc.isActiveAndEnabled ||
+                HasObstacle(npc))
+            {
                 continue;
+            }
 
             float distance = (
                 npc.transform.position - transform.position
@@ -188,6 +232,13 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
             return;
 
         ownsDialogue = false;
+
+        if (activeInteraction != null)
+        {
+            activeInteraction.CompleteInteraction();
+            activeInteraction = null;
+        }
+
         movement.SetMovementEnabled(true);
         RefreshHint();
     }

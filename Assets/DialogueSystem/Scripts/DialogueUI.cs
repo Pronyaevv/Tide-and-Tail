@@ -157,6 +157,7 @@ public sealed class DialogueUI : MonoBehaviour, IPointerClickHandler
             return;
 
         textAnimator.Cancel();
+        dialogueText.text = string.Empty;
 
         ClearChoices();
         choicesContainer.SetActive(false);
