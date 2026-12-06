@@ -95,11 +95,6 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
             if (keyboard == null)
                 return;
 
-            if (keyboard.rKey.wasPressedThisFrame)
-            {
-                dialogueUI.RequestContinue();
-                return;
-            }
 
             for (int i = 0; i < ChoiceKeys.Length; i++)
             {
