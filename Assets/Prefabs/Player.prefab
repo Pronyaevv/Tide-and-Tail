@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 3857835420921726885}
   - component: {fileID: 5611986391326487991}
   - component: {fileID: 7862710830626147293}
+  - component: {fileID: 8333638849643775004}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -235,3 +236,15 @@ MonoBehaviour:
   dialogueUI: {fileID: 0}
   movement: {fileID: 3857835420921726885}
   interactionHint: {fileID: 0}
+--- !u!114 &8333638849643775004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6979737321099037840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0ae0ff1d4e4df2448325071d294eb84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerFishing

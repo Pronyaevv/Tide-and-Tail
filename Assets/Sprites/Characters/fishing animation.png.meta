@@ -172,7 +172,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -186,7 +186,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -235,15 +235,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: fishing animation_0
+      name: d4
       rect:
         serializedVersion: 2
-        x: 19
-        y: 463
-        width: 26
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 464
+        width: 44
+        height: 47
+      alignment: 9
+      pivot: {x: 0.6337006, y: 0.3384393}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -257,15 +257,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_1
+      name: d5
       rect:
         serializedVersion: 2
-        x: 79
+        x: 253
         y: 463
-        width: 30
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 47
+        height: 53
+      alignment: 9
+      pivot: {x: 0.6992129, y: 0.3538922}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -279,37 +279,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_2
+      name: d6
       rect:
         serializedVersion: 2
-        x: 127
-        y: 463
-        width: 46
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ac4c5346405a78d10800000000000000
-      internalID: 2127850787235546314
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fishing animation_3
-      rect:
-        serializedVersion: 2
-        x: 193
-        y: 463
-        width: 44
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 325
+        y: 464
+        width: 57
+        height: 53
+      alignment: 9
+      pivot: {x: 0.47105756, y: 0.31866398}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -323,15 +301,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_4
+      name: d7
       rect:
         serializedVersion: 2
-        x: 255
-        y: 463
-        width: 46
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 404
+        y: 464
+        width: 36
+        height: 52
+      alignment: 9
+      pivot: {x: 0.34284127, y: 0.32964033}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -345,15 +323,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_5
+      name: d1
       rect:
         serializedVersion: 2
-        x: 325
-        y: 496
-        width: 18
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 19
+        y: 464
+        width: 25
+        height: 33
+      alignment: 9
+      pivot: {x: 0.5214552, y: 0.4689405}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -367,15 +345,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_6
+      name: d2
       rect:
         serializedVersion: 2
-        x: 338
-        y: 463
-        width: 43
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 78
+        y: 464
+        width: 30
+        height: 34
+      alignment: 9
+      pivot: {x: 0.59629595, y: 0.4671999}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -389,15 +367,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_7
+      name: d3
       rect:
         serializedVersion: 2
-        x: 403
-        y: 463
-        width: 38
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 127
+        y: 461
+        width: 45
+        height: 34
+      alignment: 9
+      pivot: {x: 0.72002023, y: 0.55666935}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -411,15 +389,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_8
+      name: d8
       rect:
         serializedVersion: 2
-        x: 467
+        x: 468
         y: 445
-        width: 26
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 24
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5140546, y: 0.684973}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -433,15 +411,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_9
+      name: d9
       rect:
         serializedVersion: 2
-        x: 530
-        y: 421
-        width: 28
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 531
+        y: 422
+        width: 26
+        height: 73
+      alignment: 9
+      pivot: {x: 0.49731445, y: 0.7979523}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -455,15 +433,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_10
+      name: d10
       rect:
         serializedVersion: 2
-        x: 595
-        y: 432
-        width: 26
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 596
+        y: 433
+        width: 24
+        height: 62
+      alignment: 9
+      pivot: {x: 0.4914856, y: 0.77340454}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -477,15 +455,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_11
+      name: u4
       rect:
         serializedVersion: 2
-        x: 19
-        y: 335
-        width: 26
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 212
+        y: 336
+        width: 42
+        height: 45
+      alignment: 9
+      pivot: {x: 0.26982698, y: 0.440998}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -499,15 +477,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_12
+      name: u5
       rect:
         serializedVersion: 2
-        x: 83
-        y: 335
-        width: 30
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 276
+        y: 336
+        width: 44
+        height: 49
+      alignment: 9
+      pivot: {x: 0.27267802, y: 0.39339215}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -521,15 +499,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_13
+      name: u6
       rect:
         serializedVersion: 2
-        x: 147
-        y: 335
-        width: 46
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 324
+        y: 336
+        width: 54
+        height: 53
+      alignment: 9
+      pivot: {x: 0.5141839, y: 0.38142136}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -543,37 +521,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_14
+      name: u7
       rect:
         serializedVersion: 2
-        x: 211
-        y: 335
-        width: 44
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4af3bead99336a0e0800000000000000
-      internalID: -2259061427183861852
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fishing animation_15
-      rect:
-        serializedVersion: 2
-        x: 275
-        y: 335
-        width: 46
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 392
+        y: 336
+        width: 36
+        height: 52
+      alignment: 9
+      pivot: {x: 0.659178, y: 0.3713062}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -587,15 +543,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_16
+      name: u8
       rect:
         serializedVersion: 2
-        x: 323
-        y: 335
-        width: 43
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 468
+        y: 336
+        width: 24
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5156174, y: 0.3410453}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -609,15 +565,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_17
+      name: u9
       rect:
         serializedVersion: 2
-        x: 361
-        y: 368
-        width: 18
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 532
+        y: 336
+        width: 26
+        height: 74
+      alignment: 9
+      pivot: {x: 0.463339, y: 0.24505986}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -631,15 +587,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_18
+      name: u10
       rect:
         serializedVersion: 2
-        x: 391
-        y: 335
-        width: 38
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 596
+        y: 336
+        width: 24
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4921926, y: 0.27461767}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -653,15 +609,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_19
+      name: u1
       rect:
         serializedVersion: 2
-        x: 467
-        y: 335
-        width: 26
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 20
+        y: 336
+        width: 24
+        height: 32
+      alignment: 9
+      pivot: {x: 0.49205646, y: 0.5421581}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -675,15 +631,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_20
+      name: u2
       rect:
         serializedVersion: 2
-        x: 530
-        y: 335
+        x: 84
+        y: 336
         width: 28
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 31
+      alignment: 9
+      pivot: {x: 0.47276443, y: 0.54615045}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -697,15 +653,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_21
+      name: u3
       rect:
         serializedVersion: 2
-        x: 595
-        y: 335
-        width: 26
-        height: 66
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 148
+        y: 336
+        width: 44
+        height: 31
+      alignment: 9
+      pivot: {x: 0.2809365, y: 0.58480835}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -719,15 +675,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_22
+      name: r1
       rect:
         serializedVersion: 2
-        x: 5
-        y: 255
-        width: 32
+        x: 3
+        y: 256
+        width: 33
         height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.45083502, y: 0.5119906}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -741,15 +697,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_23
+      name: r6
       rect:
         serializedVersion: 2
-        x: 133
-        y: 255
-        width: 43
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 134
+        y: 256
+        width: 41
+        height: 42
+      alignment: 9
+      pivot: {x: 0.33265537, y: 0.390625}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -763,15 +719,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_24
+      name: l1
       rect:
         serializedVersion: 2
-        x: 347
-        y: 255
-        width: 32
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 348
+        y: 256
+        width: 30
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5794017, y: 0.5432916}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -785,15 +741,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_25
+      name: l6
       rect:
         serializedVersion: 2
-        x: 464
-        y: 255
-        width: 43
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 465
+        y: 256
+        width: 41
+        height: 42
+      alignment: 9
+      pivot: {x: 0.732538, y: 0.40930468}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -807,15 +763,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_26
+      name: r2
       rect:
         serializedVersion: 2
-        x: 5
-        y: 191
-        width: 30
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 6
+        y: 192
+        width: 28
+        height: 31
+      alignment: 9
+      pivot: {x: 0.42503828, y: 0.5358956}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -829,15 +785,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_27
+      name: r7
       rect:
         serializedVersion: 2
-        x: 132
-        y: 191
-        width: 80
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 133
+        y: 192
+        width: 82
+        height: 35
+      alignment: 9
+      pivot: {x: 0.19816627, y: 0.47184885}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -851,37 +807,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_28
+      name: l2
       rect:
         serializedVersion: 2
-        x: 169
-        y: 199
-        width: 46
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a53f1fba48d571c50800000000000000
-      internalID: 6635875400355541850
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fishing animation_29
-      rect:
-        serializedVersion: 2
-        x: 349
-        y: 191
-        width: 30
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 350
+        y: 192
+        width: 28
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5911756, y: 0.53532016}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -895,37 +829,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_30
+      name: l7
       rect:
         serializedVersion: 2
-        x: 425
-        y: 199
-        width: 46
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c17a528c8bb78faf0800000000000000
-      internalID: -362403736441215204
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fishing animation_31
-      rect:
-        serializedVersion: 2
-        x: 428
-        y: 191
-        width: 80
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 429
+        y: 192
+        width: 78
+        height: 34
+      alignment: 9
+      pivot: {x: 0.83937466, y: 0.5335213}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -939,15 +851,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_32
+      name: r3
       rect:
         serializedVersion: 2
-        x: 4
-        y: 127
-        width: 37
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 5
+        y: 128
+        width: 35
+        height: 37
+      alignment: 9
+      pivot: {x: 0.35738602, y: 0.4249375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -961,15 +873,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_33
+      name: r8
       rect:
         serializedVersion: 2
-        x: 133
-        y: 127
-        width: 117
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 134
+        y: 128
+        width: 115
+        height: 31
+      alignment: 9
+      pivot: {x: 0.11681519, y: 0.5410191}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -983,15 +895,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_34
+      name: l3
       rect:
         serializedVersion: 2
-        x: 343
-        y: 127
-        width: 37
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 344
+        y: 128
+        width: 35
+        height: 37
+      alignment: 9
+      pivot: {x: 0.68715996, y: 0.42736238}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1005,15 +917,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_35
+      name: l8
       rect:
         serializedVersion: 2
-        x: 390
-        y: 127
-        width: 117
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 391
+        y: 128
+        width: 115
+        height: 31
+      alignment: 9
+      pivot: {x: 0.90627444, y: 0.56578016}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1027,15 +939,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_36
+      name: r4
       rect:
         serializedVersion: 2
         x: 0
-        y: 63
-        width: 46
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 64
+        width: 45
+        height: 51
+      alignment: 9
+      pivot: {x: 0.37610766, y: 0.3612101}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1049,15 +961,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_37
+      name: r9
       rect:
         serializedVersion: 2
-        x: 133
+        x: 134
         y: 63
-        width: 87
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 115
+        height: 32
+      alignment: 9
+      pivot: {x: 0.120142266, y: 0.5399513}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1071,37 +983,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_38
+      name: l4
       rect:
         serializedVersion: 2
-        x: 219
-        y: 63
-        width: 21
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 740558d95d78008a0800000000000000
-      internalID: -6340918923797114809
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fishing animation_39
-      rect:
-        serializedVersion: 2
-        x: 338
-        y: 63
-        width: 47
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 339
+        y: 64
+        width: 45
+        height: 51
+      alignment: 9
+      pivot: {x: 0.63602364, y: 0.36094275}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1115,37 +1005,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_40
+      name: l9
       rect:
         serializedVersion: 2
-        x: 400
+        x: 399
         y: 63
-        width: 21
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e996c1d7156827a60800000000000000
-      internalID: 7670340799914863006
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: fishing animation_41
-      rect:
-        serializedVersion: 2
-        x: 420
-        y: 63
-        width: 87
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 107
+        height: 32
+      alignment: 9
+      pivot: {x: 0.90661305, y: 0.5779021}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1159,15 +1027,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_42
+      name: r5
       rect:
         serializedVersion: 2
-        x: 1
+        x: 2
         y: 0
-        width: 39
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 37
+        height: 50
+      alignment: 9
+      pivot: {x: 0.39546522, y: 0.34018308}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1181,15 +1049,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_43
+      name: r10
       rect:
         serializedVersion: 2
-        x: 133
+        x: 134
         y: 0
-        width: 73
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 71
+        height: 31
+      alignment: 9
+      pivot: {x: 0.19173056, y: 0.5301923}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1203,15 +1071,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_44
+      name: l5
       rect:
         serializedVersion: 2
-        x: 344
+        x: 345
         y: 0
-        width: 39
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 37
+        height: 50
+      alignment: 9
+      pivot: {x: 0.60649234, y: 0.35309064}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1225,15 +1093,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: fishing animation_45
+      name: l10
       rect:
         serializedVersion: 2
-        x: 434
+        x: 435
         y: 0
-        width: 73
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 71
+        height: 31
+      alignment: 9
+      pivot: {x: 0.86255354, y: 0.5614236}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1250,7 +1118,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 69afb5532e2d4de4996f11875c7118ff
     internalID: 0
     vertices: []
     indices: 
@@ -1258,54 +1126,55 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      fishing animation_0: 4384869366966537028
-      fishing animation_1: -8088691467801021810
-      fishing animation_10: 7602023546498696532
-      fishing animation_11: -4556397911209771240
-      fishing animation_12: 4936338554069200757
-      fishing animation_13: 9182513985476022551
+      d1: -4977787095553491190
+      d10: 7602023546498696532
+      d2: -7389069125914330680
+      d3: -4634758033442309613
+      d4: 4384869366966537028
+      d5: -8088691467801021810
+      d6: -8982417469198227348
+      d7: -5432805849850156067
+      d8: -3397382235445898857
+      d9: 8717703301918602726
       fishing animation_14: -2259061427183861852
-      fishing animation_15: -8510502279718018007
-      fishing animation_16: 5307249680569518536
-      fishing animation_17: -1194800697585258870
-      fishing animation_18: -2085385894053833828
-      fishing animation_19: 5268000369999131979
-      fishing animation_2: 2127850787235546314
-      fishing animation_20: 2331737494870704791
-      fishing animation_21: 4202888026229341315
-      fishing animation_22: 5474372275822260813
-      fishing animation_23: -5921362050596828009
-      fishing animation_24: -5543110324377869416
-      fishing animation_25: 7420950553600418226
-      fishing animation_26: -2704739856932604195
-      fishing animation_27: 8772136605316794094
       fishing animation_28: 6635875400355541850
-      fishing animation_29: -7754846706930080296
-      fishing animation_3: -8982417469198227348
       fishing animation_30: -362403736441215204
-      fishing animation_31: 3423668344912923197
-      fishing animation_32: -8962218517878309752
-      fishing animation_33: 6897333346625936287
-      fishing animation_34: -7815995905721976126
-      fishing animation_35: -3178897641840694914
-      fishing animation_36: -672076526007138286
-      fishing animation_37: -6572134588719282101
       fishing animation_38: -6340918923797114809
-      fishing animation_39: -5959026397078396095
-      fishing animation_4: -5432805849850156067
       fishing animation_40: 7670340799914863006
-      fishing animation_41: -4231413817736907933
-      fishing animation_42: -8482545135422470361
-      fishing animation_43: -304247454928607794
-      fishing animation_44: 5169988148926169195
-      fishing animation_45: 4070207214175635433
-      fishing animation_5: -4977787095553491190
-      fishing animation_6: -7389069125914330680
-      fishing animation_7: -4634758033442309613
-      fishing animation_8: -3397382235445898857
-      fishing animation_9: 8717703301918602726
+      l1: -5543110324377869416
+      l10: 4070207214175635433
+      l2: -7754846706930080296
+      l3: -7815995905721976126
+      l4: -5959026397078396095
+      l5: 5169988148926169195
+      l6: 7420950553600418226
+      l7: 3423668344912923197
+      l8: -3178897641840694914
+      l9: -4231413817736907933
+      r1: 5474372275822260813
+      r10: -304247454928607794
+      r2: -2704739856932604195
+      r3: -8962218517878309752
+      r4: -672076526007138286
+      r5: -8482545135422470361
+      r6: -5921362050596828009
+      r7: 8772136605316794094
+      r8: 6897333346625936287
+      r9: -6572134588719282101
+      u1: 5268000369999131979
+      u10: -2085385894053833828
+      u2: 2331737494870704791
+      u3: 4202888026229341315
+      u4: -4556397911209771240
+      u5: 4936338554069200757
+      u6: 9182513985476022551
+      u7: -8510502279718018007
+      u8: 5307249680569518536
+      u9: -1194800697585258870
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
