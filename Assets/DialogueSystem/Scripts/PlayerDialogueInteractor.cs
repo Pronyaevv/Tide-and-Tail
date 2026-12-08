@@ -13,25 +13,33 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
     [Header("UI")]
     [SerializeField] private GameObject interactionHint;
 
+    [Header("Quest")]
+    [SerializeField] private QuestTracker questTracker;
+    [SerializeField] private NPCDialogueTrigger mirra;
+    [SerializeField] private NPCDialogueTrigger badger;
+    [SerializeField] private NPCDialogueTrigger bottle;
+
     private readonly List<NPCDialogueTrigger> nearbyNPCs = new();
     private readonly List<RaycastHit2D> obstacleHits = new();
 
     private bool ownsDialogue;
 
     private NPCDialogueTrigger activeInteraction;
+    private RaftController nearbyRaft;
+
     private static readonly (Key Main, Key Numpad)[] ChoiceKeys =
-{
-    (Key.Digit1, Key.Numpad1),
-    (Key.Digit2, Key.Numpad2),
-    (Key.Digit3, Key.Numpad3),
-    (Key.Digit4, Key.Numpad4),
-    (Key.Digit5, Key.Numpad5),
-    (Key.Digit6, Key.Numpad6),
-    (Key.Digit7, Key.Numpad7),
-    (Key.Digit8, Key.Numpad8),
-    (Key.Digit9, Key.Numpad9),
-    (Key.Digit0, Key.Numpad0)
-};
+    {
+        (Key.Digit1, Key.Numpad1),
+        (Key.Digit2, Key.Numpad2),
+        (Key.Digit3, Key.Numpad3),
+        (Key.Digit4, Key.Numpad4),
+        (Key.Digit5, Key.Numpad5),
+        (Key.Digit6, Key.Numpad6),
+        (Key.Digit7, Key.Numpad7),
+        (Key.Digit8, Key.Numpad8),
+        (Key.Digit9, Key.Numpad9),
+        (Key.Digit0, Key.Numpad0)
+    };
 
     private void Awake()
     {
@@ -58,7 +66,6 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
             dialogueManager.DialogueEnded += OnDialogueEnded;
     }
 
-
     private void OnDisable()
     {
         if (dialogueManager != null)
@@ -73,6 +80,7 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
 
         ownsDialogue = false;
         activeInteraction = null;
+        nearbyRaft = null;
         nearbyNPCs.Clear();
 
         if (movement != null)
@@ -81,7 +89,6 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
         if (interactionHint != null)
             interactionHint.SetActive(false);
     }
-
 
     private void Update()
     {
@@ -94,7 +101,6 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
 
             if (keyboard == null)
                 return;
-
 
             for (int i = 0; i < ChoiceKeys.Length; i++)
             {
@@ -117,6 +123,15 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
         if (Keyboard.current?.eKey.wasPressedThisFrame != true)
             return;
 
+        // Взаимодействие с плотом.
+        if (nearbyRaft != null)
+        {
+            nearbyRaft.Interact();
+            RefreshHint();
+            return;
+        }
+
+        // Взаимодействие с NPC.
         NPCDialogueTrigger npc = GetNearbyNPC();
 
         if (npc == null || npc.Dialogue == null)
@@ -126,7 +141,9 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
         {
             activeInteraction = npc;
             ownsDialogue = true;
+
             movement.SetMovementEnabled(false);
+
             RefreshHint();
         }
     }
@@ -143,6 +160,20 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
     public void ExitRange(NPCDialogueTrigger npc)
     {
         nearbyNPCs.Remove(npc);
+        RefreshHint();
+    }
+
+    public void EnterRaftRange(RaftController raft)
+    {
+        nearbyRaft = raft;
+        RefreshHint();
+    }
+
+    public void ExitRaftRange(RaftController raft)
+    {
+        if (nearbyRaft == raft)
+            nearbyRaft = null;
+
         RefreshHint();
     }
 
@@ -216,7 +247,10 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
             !ownsDialogue &&
             dialogueManager != null &&
             !dialogueManager.IsDialogueActive &&
-            GetNearbyNPC() != null;
+            (
+                GetNearbyNPC() != null ||
+                (nearbyRaft != null && nearbyRaft.CanInteract)
+            );
 
         interactionHint.SetActive(canInteract);
     }
@@ -228,13 +262,35 @@ public sealed class PlayerDialogueInteractor : MonoBehaviour
 
         ownsDialogue = false;
 
-        if (activeInteraction != null)
+        NPCDialogueTrigger completedInteraction = activeInteraction;
+        activeInteraction = null;
+
+        if (completedInteraction != null)
         {
-            activeInteraction.CompleteInteraction();
-            activeInteraction = null;
+            // Сохраняем прежнее поведение бутылки
+            // и других взаимодействий.
+            completedInteraction.CompleteInteraction();
+
+            if (questTracker != null)
+            {
+                if (completedInteraction == mirra)
+                {
+                    questTracker.CompleteMirraQuest();
+                }
+                else if (completedInteraction == badger)
+                {
+                    questTracker.CompleteBadgerQuest();
+                    questTracker.CompleteFinalQuest();
+                }
+                else if (completedInteraction == bottle)
+                {
+                    questTracker.CompleteBottleQuest();
+                }
+            }
         }
 
         movement.SetMovementEnabled(true);
+
         RefreshHint();
     }
 }
