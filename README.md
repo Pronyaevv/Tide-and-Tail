@@ -1,14 +1,11 @@
 <div align="center">
 
-# 🌊 TIDE & TAIL
-
-### 🐈 Котик, лодка и тайны затопленного мира 
+<img src="README-assets/tide-and-tail-banner.png" alt="Tide & Tail — Banner" width="100%">
 
 **Сюжетный 2D top-down симулятор рыбалки в пиксельной стилистике**
 
 ![Unity](https://img.shields.io/badge/Движок-Unity-222222?logo=unity&logoColor=white)
-![C
-Sharp](https://img.shields.io/badge/Язык-C%23-68217A?logo=csharp&logoColor=white)
+![C Sharp](https://img.shields.io/badge/Язык-C%23-68217A?logo=csharp&logoColor=white)
 ![Жанр](https://img.shields.io/badge/Жанр-Рыбалка%20%7C%20Приключение-168aad)
 ![Статус](https://img.shields.io/badge/Статус-В%20разработке-f4a261)
 </div>
@@ -49,8 +46,8 @@ Sharp](https://img.shields.io/badge/Язык-C%23-68217A?logo=csharp&logoColor=w
 
 - Реализовать управление лодкой и перемещение по затопленному миру.
 - Создать базовую механику рыбалки и взаимодействие с окружением.
-- Разработать логику NPC: систему диалогов, торговлю.
-- Реализовать игровую экономику: продажу улова, улучшение снастей.
+- Разработать логику NPC: систему диалогов, торговлю и репутацию.
+- Реализовать игровую экономику: продажу улова, улучшение снастей и развитие поселений.
 
 ### 🎨 Графика и контент
 
@@ -114,4 +111,3 @@ Sharp](https://img.shields.io/badge/Язык-C%23-68217A?logo=csharp&logoColor=w
 *История затопленного мира, которую предстоит открыть.*
 
 </div>
-
